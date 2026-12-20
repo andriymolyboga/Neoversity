@@ -1,0 +1,16 @@
+# Compiled Java classes and build tools
+bin/
+out/
+target/
+*.class
+*.jar
+
+# IDE and editor metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# Optional: keep VS Code settings only if shared with the course
+.vscode/
